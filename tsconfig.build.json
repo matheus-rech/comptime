@@ -7,7 +7,11 @@
     "emitDeclarationOnly": true,
     "noEmit": false,
     "outDir": "dist",
-    "rootDir": "src"
+    "rootDir": "src",
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
   },
-  "exclude": ["src/*.test.ts"]
+  "exclude": [
+    "src/*.test.ts"
+  ]
 }
